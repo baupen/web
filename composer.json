@@ -78,6 +78,11 @@
     "allow-plugins": {
       "symfony/flex": true,
       "symfony/runtime": true
+    },
+    "policy": {
+      "advisories": {
+        "ignore": ["tecnickcom/tcpdf"]
+      }
     }
   },
   "autoload": {
