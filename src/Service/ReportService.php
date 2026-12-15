@@ -22,6 +22,7 @@ readonly class ReportService implements ReportServiceInterface
 
     public function generatePdfReport(array $issues, Filter $filter, ReportElements $reportElements, ?string $author = null): string
     {
+        set_time_limit(400);
         return $this->pdfService->generatePdfReport($issues, $filter, $reportElements, $author);
     }
 
